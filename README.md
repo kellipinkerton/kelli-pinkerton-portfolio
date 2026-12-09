@@ -74,12 +74,15 @@ Python · PowerShell · Bash · Faker · pandas · JSON · CSV · Docker/Batect 
 
 ### 📂 Technical Projects
 
-**Manning Data Mesh LiveProjects | 3 Projects Completed**
+**Manning Data Mesh liveProjects | Completed all five guided projects**
 
-- Completed three guided live projects on self-service data platform, source data products, and publishing derived data products.
-- Worked with Python, Faker, pandas, JSON, CSV, Docker/Batect, and GitHub for creating, organizing, and handling data.
-- Created datasets made up of 1,000 subscription records, 1,000 movies records and 1,000 watch events records.
-- Registered source data products and published movie recommendation data products that created 38 recommendations during testing.
+These projects used a fictional streaming service to show how different teams can share data, build features with it, and protect personal information.
+
+1. **Build a Self-Serve Data Platform** — I built a setup where teams could make their data available for other teams to use.
+2. **Push Data Into Data Products** — I prepared and loaded data so other teams could use it in their projects.
+3. **Publish Data Products** — I created sample data for movies, subscriptions, and viewing activity. I used it to build a movie recommendation tool that produced 38 recommendations in a test run.
+4. **Manage Data Products** — I found that changing the movie categories caused the recommendation tool to return zero results. I kept the original categories and added a separate field for more specific ones. After I tested the change, all 38 recommendations came back.
+5. **Ensure Computational Governance** — I wrote and tested Python scripts that checked whether teams had identified who owned the data and listed what it contained. I also wrote scripts to find likely names and email addresses in sample data and replace them with placeholders.
 
 ---
 
