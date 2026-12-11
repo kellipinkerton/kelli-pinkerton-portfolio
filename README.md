@@ -3,7 +3,7 @@
 # KELLI PINKERTON
 ### Networking & Cybersecurity
 
-**Longview, TX** · **(903) 520-7600**  
+**Longview, TX**  
 [kellip1230@outlook.com](mailto:kellip1230@outlook.com) · [GitHub Portfolio](https://github.com/kellipinkerton/kelli-pinkerton-portfolio)
 
 ![Networking](https://img.shields.io/badge/Networking-2563EB?style=for-the-badge)
